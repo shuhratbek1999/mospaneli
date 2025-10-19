@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mospaneli — Фасадные решения</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container header-content">
+        <div class="logo">MOS<span>PANELI</span></div>
+
+        <!-- Desktop Nav -->
+        <nav class="nav">
+          <a href="#home">Главная</a>
+          <a href="#services">Услуги</a>
+          <a href="#projects">Проекты</a>
+          <a href="#about">О компании</a>
+          <a href="#contacts">Контакты</a>
+          <!-- <button class="btn-primary desktop-btn">Оставить заявку</button> -->
+        </nav>
+
+        <!-- Right Side -->
+        <div class="right-side">
+          <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+            🌙
+          </button>
+          <a href="tel:+79999999999" class="phone">+7 (999) 999-99-99</a>
+          <button class="btn-primary desktop-btn">Оставить заявку</button>
+          <button class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-- Existing Header remains the same -->
+
+    <!-- Modal -->
+    <div class="modal" id="requestModal">
+      <div class="modal-overlay"></div>
+      <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <h2>Оставить заявку</h2>
+        <p>Заполните форму и мы свяжемся с вами в ближайшее время.</p>
+        <form class="modal-form">
+          <input type="text" placeholder="Ваше имя" required />
+          <input type="tel" placeholder="Телефон" required />
+          <input type="email" placeholder="Email" />
+          <textarea placeholder="Сообщение" rows="4"></textarea>
+          <button type="submit" class="btn-primary">Отправить</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Mobile menu panel -->
+    <div class="mobile-menu">
+      <nav>
+        <a href="#home">Главная</a>
+        <a href="#services">Услуги</a>
+        <a href="#projects">Проекты</a>
+        <a href="#about">О компании</a>
+        <a href="#contacts">Контакты</a>
+        <a href="tel:+79999999999" class="phone">+7 (999) 999-99-99</a>
+        <button class="btn-primary mobile-btn">Оставить заявку</button>
+      </nav>
+    </div>
+
+    <!-- HERO -->
+    <section id="home" class="hero reveal">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <h1>
+          Премиальные фасадные панели<br /><span class="accent"
+            >для современных зданий</span
+          >
+        </h1>
+        <p>
+          Производим, поставляем и устанавливаем панели с гарантией качества и
+          индивидуальным подходом.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-secondary">Рассчитать стоимость</button>
+          <a href="#projects" class="btn-primary ghost">Наши проекты</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <strong class="stat" data-target="350">0</strong
+            ><span>Проектов</span>
+          </div>
+          <div>
+            <strong class="stat" data-target="10">0</strong
+            ><span>Лет на рынке</span>
+          </div>
+          <div>
+            <strong class="stat" data-target="150">0</strong
+            ><span>Монтажников</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="services reveal container">
+      <h2 class="section-title">Наши услуги</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Производство панелей</h3>
+          <p>Изготовление панелей по индивидуальным размерам и требованиям.</p>
+        </div>
+        <div class="service-card">
+          <h3>Монтаж и монтажные работы</h3>
+          <p>Профессиональный монтаж с учётом всех нормативов и сроков.</p>
+        </div>
+        <div class="service-card">
+          <h3>Доставка и логистика</h3>
+          <p>Быстрая доставка по всей России с гарантией сохранности.</p>
+        </div>
+        <div class="service-card">
+          <h3>Техническая поддержка</h3>
+          <p>Консультации и постгарантийное обслуживание проектов.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features container reveal">
+      <div class="feature">
+        <img
+          src="https://img.icons8.com/ios-filled/100/ffffff/checked.png"
+          alt=""
+        />
+        <h3>Высокое качество</h3>
+        <p>Современные материалы и технологии производства</p>
+      </div>
+      <div class="feature">
+        <img
+          src="https://img.icons8.com/ios-filled/100/ffffff/guarantee.png"
+          alt=""
+        />
+        <h3>Гарантия 10 лет</h3>
+        <p>Мы уверены в надёжности своей продукции</p>
+      </div>
+      <div class="feature">
+        <img
+          src="https://www.svgrepo.com/show/513762/fast-delivery.svg"
+          alt="Быстрая установка"
+          width="80"
+          height="80"
+        />
+        <h3>Быстрая установка</h3>
+        <p>Профессиональный монтаж в кратчайшие сроки</p>
+      </div>
+    </section>
+
+    <!-- PROJECTS / GALLERY -->
+    <section id="projects" class="projects reveal">
+      <div class="container">
+        <h2 class="section-title">Наши проекты</h2>
+        <p class="lead">
+          Подборка реализованных решений — фасады жилых и коммерческих объектов.
+        </p>
+
+        <div class="projects-grid">
+          <!-- card 1 -->
+          <article class="project-card">
+            <img
+              src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=900&q=60"
+              alt=""
+            />
+            <div class="project-info">
+              <h4>Жилой комплекс «Север»</h4>
+              <p>Алюминиевые панели, антрацитовый цвет, 1200 м².</p>
+            </div>
+          </article>
+
+          <!-- card 2 -->
+          <article class="project-card">
+            <img
+              src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=60"
+              alt="Современный бизнес-центр"
+            />
+            <div class="project-info">
+              <h4>Бизнес-центр «Плаза»</h4>
+              <p>Композиционные панели, зеркальный эффект, 800 м².</p>
+            </div>
+          </article>
+
+          <!-- card 3 -->
+          <article class="project-card">
+            <img
+              src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=900&q=60"
+              alt=""
+            />
+            <div class="project-info">
+              <h4>Многоэтажка «Орион»</h4>
+              <p>Керамогранитные панели, оттенок «песок», 1500 м².</p>
+            </div>
+          </article>
+
+          <!-- card 4 -->
+          <article class="project-card">
+            <img
+              src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?auto=format&fit=crop&w=900&q=60"
+              alt=""
+            />
+            <div class="project-info">
+              <h4>Shopping Mall</h4>
+              <p>Декоративные фасады, акцентные элементы и LED-подсветка.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials reveal container">
+      <h2 class="section-title">Отзывы клиентов</h2>
+      <div class="testimonials-wrap">
+        <div class="testimonial active">
+          <p>
+            «Отличная команда — сделали фасад быстро и качественно.
+            Рекомендуем!»
+          </p>
+          <strong>— ООО «СтройГрад»</strong>
+        </div>
+        <div class="testimonial">
+          <p>«Работа выполнена в срок, материалы соответствуют описанию.»</p>
+          <strong>— ИП Кузнецов</strong>
+        </div>
+        <div class="testimonial">
+          <p>«Доброжелательное обслуживание и честное ценообразование.»</p>
+          <strong>— ТСЖ «Сосновый»</strong>
+        </div>
+        <div class="test-controls">
+          <button id="prev">‹</button>
+          <button id="next">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq reveal container">
+      <h2 class="section-title">Вопрос-ответ</h2>
+      <div class="accordion">
+        <div class="accordion-item">
+          <button class="acc-btn">
+            Какая гарантия на панели?<span class="acc-icon">+</span>
+          </button>
+          <div class="acc-content">
+            <p>
+              Гарантия 10 лет на материалы и монтаж при соблюдении условий
+              эксплуатации.
+            </p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="acc-btn">
+            Какой срок изготовления заказа?<span class="acc-icon">+</span>
+          </button>
+          <div class="acc-content">
+            <p>
+              Стандартный срок — 2–4 недели в зависимости от объёма и сложности.
+            </p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="acc-btn">
+            Можете ли вы работать по СНиПам?<span class="acc-icon">+</span>
+          </button>
+          <div class="acc-content">
+            <p>
+              Да, все проекты соответствуют действующим нормативам и требованиям
+              безопасности.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTNERS -->
+    <section class="partners reveal container">
+      <h2 class="section-title">Наши партнёры</h2>
+
+      <div class="partners-row">
+        <div class="partner-item">
+          <img src="./images/apple.svg" alt="Apple" />
+        </div>
+        <div class="partner-item">
+          <img src="./images/google.svg" alt="Google" />
+        </div>
+        <div class="partner-item">
+          <img src="./images/microstation.svg" alt="Microsoft" />
+        </div>
+        <div class="partner-item">
+          <img src="./images/samsung.svg" alt="Samsung" />
+        </div>
+        <div class="partner-item">
+          <img src="./images/sony.svg" alt="Sony" />
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta reveal">
+      <div class="container cta-box">
+        <h2>Готовы обсудить проект?</h2>
+        <p>
+          Оставьте заявку — мы подготовим расчёт и предложим оптимальные
+          решения.
+        </p>
+        <div class="cta-actions">
+          <button class="btn-primary">Оставить заявку</button>
+          <a href="#contacts" class="btn-secondary">Связаться с менеджером</a>
+        </div>
+      </div>
+    </section>
+    <!-- ABOUT / О КОМПАНИИ -->
+    <section id="about" class="about reveal container">
+      <h2 class="section-title">О компании MOSPANELI</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+            MOSPANELI — ведущая компания по производству и установке фасадных
+            панелей в России. Мы предлагаем премиальные решения для жилых,
+            коммерческих и промышленных зданий.
+          </p>
+          <p>
+            Наша миссия — создавать надежные и эстетически привлекательные
+            фасады, используя современные технологии и высококачественные
+            материалы. Каждый проект выполняется с индивидуальным подходом к
+            клиенту.
+          </p>
+          <ul>
+            <li>Более 10 лет опыта на рынке фасадных решений</li>
+            <li>Свыше 350 успешно реализованных проектов</li>
+            <li>Профессиональная команда монтажников</li>
+            <li>Гарантия на материалы и монтаж до 10 лет</li>
+          </ul>
+        </div>
+        <div class="about-image">
+          <img
+            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=60"
+            alt="О компании MOSPANELI"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contacts" class="contact-section reveal">
+      <div class="container contact-box">
+        <h2>Свяжитесь с нами</h2>
+        <form class="contact-form">
+          <input type="text" placeholder="Ваше имя" required />
+          <input type="tel" placeholder="Телефон" required />
+          <input type="email" placeholder="Email" />
+          <textarea placeholder="Сообщение" rows="4"></textarea>
+          <button class="btn-secondary">Отправить</button>
+        </form>
+        <div class="map">
+          <!-- Можно вставить iframe Google Maps -->
+          <img
+            src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?auto=format&fit=crop&w=900&q=60"
+            alt="map"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="logo">MOS<span>PANELI</span></div>
+          <p class="muted">
+            Премиальные фасадные решения. Производство • Поставка • Монтаж
+          </p>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <p>Тел: +7 (999) 999-99-99<br />Email: info@mospaneli.ru</p>
+        </div>
+        <div>
+          <h4>Адрес</h4>
+          <p>г. Москва, ул. Примерная, 12</p>
+        </div>
+        <div>
+          <h4>Мы в соцсетях</h4>
+          <div class="socials">
+            <a href="#">Instagram</a>
+            <a href="#">VK</a>
+            <a href="#">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+      <div class="container copyright">
+        <p>© 2025 MOSPANELI. Все права защищены.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
